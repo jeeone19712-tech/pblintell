@@ -1,0 +1,24 @@
+--- PAGE 1 ---
+Mantra4Change PBL AI Prework Candidate
+Package
+This document tells candidates how to access the complete data and instruction package.
+Download Link
+Download the ZIP package from Google Drive:
+https://drive.google.com/file/d/1cEEo7VHYYxNkzf-_HMdNJeGnq8SOOykT/view?usp=drivesdk
+Recommended Steps
+ Open the Google Drive link above.
+ Click Download to save the ZIP file to your computer.
+ Unzip the package before starting the assignment.
+ Begin with 01_Assignment_Brief/Mantra4Change_PBL_AI_Prework_Assignment.pdf.
+ Use 02_Primary_PBL_Data for the monthly PBL response CSVs.
+ Use 03_Grant_Reporting_Evidence for grant finance, performance, report material, and evidence assets.
+Package Contents
+ Assignment brief PDF.
+ Three monthly PBL CSV files for July, August, and September 2025.
+ Three grant reporting CSV files.
+ Synthetic evidence images and synthetic media assets.
+ README PDFs explaining the primary data and grant evidence folders.
+Important Note
+All data, grant labels, school codes, geography labels, finance units, writeups, images, and media records in
+this package are synthetic and for assessment use only. They should not be treated as official monitoring,
+donor, finance, field, or media records.

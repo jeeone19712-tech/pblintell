@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/pbl-program-intelligence/server.js"
+    },
+    {
+      "source": "/assets/(.*)",
+      "destination": "/pbl-program-intelligence/public/assets/$1"
+    },
+    {
+      "source": "/evidence-images/(.*)",
+      "destination": "/candidate_package/03_Grant_Reporting_Evidence/images/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/pbl-program-intelligence/public/index.html"
+    }
+  ]
+}
